@@ -2,8 +2,9 @@
 ## Warum?
 
 ## Wen erreichen?
+* deutsch-sprachiger Nutzerkreis
 * Technische Redakteure, zum (kennen)lernen
-* Tool Provider (als Referenzprojekt)
+* Kleine Tool-Hersteller ggf. Berater (als Referenzprojekt)
 
 ## Was wollen wir damit machen?
 
