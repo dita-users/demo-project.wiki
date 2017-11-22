@@ -8,6 +8,7 @@
 * Wie Elemente beschränken
 
 ## Dita Glass
+* Word, Excel, etc
 
 ## Output 
 * DITA-OT Customizing
