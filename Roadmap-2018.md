@@ -6,3 +6,8 @@
 
 ## Constraints
 * Wie Elemente beschränken
+
+## Output 
+* DITA-OT Customizing
+* XSL ?
+* CSS ?
