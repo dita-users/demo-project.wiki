@@ -22,4 +22,4 @@
 
 ## Versionierung
 * Version vs Revision
-* Git/Subversion
+* Git/Subversion -> Dita for Small Teams 
