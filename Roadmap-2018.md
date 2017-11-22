@@ -1,14 +1,19 @@
 # Themen
 
+## Dita Glass
+* Word, Excel, etc
+* Markdown
+
+## Reuse
+* keys
+* conrefs
+
 ## Übersetzung
 * Projekt-Struktur
 * XLIFF
 
 ## Constraints
 * Wie Elemente beschränken
-
-## Dita Glass
-* Word, Excel, etc
 
 ## Output 
 * DITA-OT Customizing
@@ -18,6 +23,3 @@
 ## Versionierung
 * Version vs Revision
 * Git/Subversion
-
-## Markdown
-* Round Trip
