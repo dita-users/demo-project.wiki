@@ -12,5 +12,9 @@
 * XSL ?
 * CSS ?
 
+## Versionierung
+* Version vs Revision
+* Git/Subversion
+
 ## Markdown
 * Round Trip
