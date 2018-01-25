@@ -6,7 +6,9 @@
 
 ## Reuse
 * keys
+* keyscopes
 * conrefs
+* conkeyrefs
 
 ## Übersetzung
 * Projekt-Struktur
