@@ -25,6 +25,7 @@
 
 ## Output 
 * DITA-OT Customizing 2.5
+ * Responsive Web 
 * Was ist neu in 3.0.x  (Spoiler: geht nix!)
 * XSL ?
 * CSS ?
