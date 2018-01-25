@@ -6,7 +6,9 @@
 
 ## Word zu Dita
 * per c-rex
-* Dita Glass
+* word2dita
+* OpenXML SDK
+* ...
 
 ## Reuse
 * keys
