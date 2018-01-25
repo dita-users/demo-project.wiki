@@ -18,7 +18,8 @@
 * Wie Elemente beschränken
 
 ## Output 
-* DITA-OT Customizing
+* DITA-OT Customizing 2.5
+* Was ist neu in 3.0.x  (Spoiler: geht nix!)
 * XSL ?
 * CSS ?
 
