@@ -28,6 +28,7 @@
 
 ## Constraints
 * Wie Elemente beschränken
+* wie mit RelaxNG ?
 
 ## Output 
 * DITA-OT Customizing 2.5
